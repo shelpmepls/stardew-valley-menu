@@ -1,2 +1,5 @@
 # stardew-valley-menu
-First solo mini project I created while currently learning HTML and CSS. It's a bit messy, but looking forward to improving!
+
+## Features
+- This was created using HTML and CSS
+- My first mini project as I'm currently learning how to code, and look forward to improving.
